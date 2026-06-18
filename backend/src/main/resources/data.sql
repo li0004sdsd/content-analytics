@@ -1,0 +1,47 @@
+INSERT INTO users (username, email, password, role, created_at) VALUES
+('admin', 'admin@contentanalytics.com', '$2a$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy', 'ADMIN', NOW()),
+('demo', 'demo@contentanalytics.com', '$2a$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy', 'USER', NOW());
+
+INSERT INTO content (title, platform, category, author, description, published_at, created_at) VALUES
+('How to Master Vue 3 Composition API', 'YouTube', 'Technology', 'TechGuru', 'Complete guide to Vue 3', '2024-01-15 10:00:00', NOW()),
+('Top 10 Travel Destinations 2024', 'Instagram', 'Travel', 'WanderlustBlog', 'Best places to visit', '2024-01-20 12:00:00', NOW()),
+('Healthy Meal Prep for Busy Professionals', 'TikTok', 'Food', 'HealthyChef', 'Quick meal prep ideas', '2024-01-25 09:00:00', NOW()),
+('Spring Boot Microservices Architecture', 'YouTube', 'Technology', 'DevExpert', 'Building scalable apps', '2024-02-01 11:00:00', NOW()),
+('Photography Tips for Beginners', 'Instagram', 'Photography', 'PhotoArtist', 'Camera basics guide', '2024-02-05 14:00:00', NOW()),
+('Vegan Recipes That Actually Taste Good', 'TikTok', 'Food', 'HealthyChef', 'Delicious vegan meals', '2024-02-10 10:00:00', NOW()),
+('React vs Vue: Which to Choose in 2024', 'YouTube', 'Technology', 'TechGuru', 'Framework comparison', '2024-02-15 13:00:00', NOW()),
+('Budget Travel Tips: Europe on $50 a Day', 'Instagram', 'Travel', 'WanderlustBlog', 'Affordable travel guide', '2024-02-20 09:00:00', NOW()),
+('Advanced Landscape Photography', 'Instagram', 'Photography', 'PhotoArtist', 'Pro photography techniques', '2024-03-01 11:00:00', NOW()),
+('Docker and Kubernetes Explained', 'YouTube', 'Technology', 'DevExpert', 'Container orchestration', '2024-03-05 10:00:00', NOW());
+
+INSERT INTO content_metrics (content_id, date, views, likes, shares, comments, watch_time, bounce_rate, created_at) VALUES
+(1, '2024-01-15', 15000, 1200, 450, 280, 8.5, 35.2, NOW()),
+(1, '2024-01-16', 12000, 980, 320, 210, 7.8, 38.1, NOW()),
+(1, '2024-01-17', 9500, 760, 250, 180, 7.2, 40.5, NOW()),
+(1, '2024-01-18', 8200, 640, 210, 150, 6.9, 42.0, NOW()),
+(2, '2024-01-20', 22000, 3400, 1800, 560, 3.2, 25.8, NOW()),
+(2, '2024-01-21', 18500, 2900, 1500, 480, 3.0, 27.5, NOW()),
+(2, '2024-01-22', 15000, 2400, 1200, 390, 2.8, 29.0, NOW()),
+(3, '2024-01-25', 45000, 8200, 12000, 1200, 1.5, 15.2, NOW()),
+(3, '2024-01-26', 38000, 7100, 10500, 1050, 1.4, 16.8, NOW()),
+(3, '2024-01-27', 32000, 6200, 9000, 890, 1.3, 18.0, NOW()),
+(4, '2024-02-01', 18000, 1500, 580, 320, 9.2, 32.5, NOW()),
+(4, '2024-02-02', 14500, 1200, 460, 260, 8.8, 34.0, NOW()),
+(4, '2024-02-03', 11000, 920, 360, 200, 8.5, 36.5, NOW()),
+(5, '2024-02-05', 25000, 4200, 2100, 680, 4.5, 22.0, NOW()),
+(5, '2024-02-06', 20000, 3500, 1750, 580, 4.2, 24.5, NOW()),
+(5, '2024-02-07', 16000, 2800, 1400, 460, 4.0, 26.0, NOW()),
+(6, '2024-02-10', 52000, 9500, 14000, 1800, 1.8, 12.5, NOW()),
+(6, '2024-02-11', 44000, 8200, 12000, 1560, 1.7, 14.0, NOW()),
+(6, '2024-02-12', 38000, 7100, 10200, 1380, 1.6, 15.5, NOW()),
+(7, '2024-02-15', 28000, 2100, 850, 420, 7.5, 36.8, NOW()),
+(7, '2024-02-16', 22000, 1680, 680, 340, 7.2, 38.2, NOW()),
+(7, '2024-02-17', 18000, 1380, 560, 280, 6.9, 40.0, NOW()),
+(8, '2024-02-20', 19000, 3200, 1600, 450, 3.5, 28.5, NOW()),
+(8, '2024-02-21', 15500, 2600, 1300, 370, 3.3, 30.0, NOW()),
+(9, '2024-03-01', 31000, 5500, 2800, 820, 5.2, 20.5, NOW()),
+(9, '2024-03-02', 25000, 4500, 2300, 680, 5.0, 22.0, NOW()),
+(9, '2024-03-03', 20000, 3600, 1800, 560, 4.8, 23.5, NOW()),
+(10, '2024-03-05', 21000, 1750, 680, 380, 10.2, 30.0, NOW()),
+(10, '2024-03-06', 17000, 1420, 550, 310, 9.8, 32.5, NOW()),
+(10, '2024-03-07', 13500, 1130, 430, 250, 9.5, 34.0, NOW());
